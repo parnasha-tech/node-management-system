@@ -1,0 +1,22 @@
+{
+  "name": "node_management_system_server",
+  "version": "1.0.0",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "cms": "node server.js",
+    "node1": "cross-env NODE_ID=node-1 PORT=5001 CMS_URL=http://localhost:4000 NODE_IP=127.0.0.1 node node_app.js",
+    "node2": "cross-env NODE_ID=node-2 PORT=5002 CMS_URL=http://localhost:4000 NODE_IP=127.0.0.1 node node_app.js",
+    "node3": "cross-env NODE_ID=node-3 PORT=5003 CMS_URL=http://localhost:4000 NODE_IP=127.0.0.1 node node_app.js"
+  },
+  "dependencies": {
+    "axios": "^1.13.1",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "multer": "^2.0.2",
+    "cross-env": "^7.0.3",
+    "pg": "^8.16.3"
+  }
+}
+
+
